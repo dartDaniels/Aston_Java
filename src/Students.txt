@@ -1,0 +1,4 @@
+Ivan;Crime and Punishment,Dostoevsky,671,1866;The Idiot,Dostoevsky,640,1869;Dune,Frank Herbert,500,1965;Clean Code,Robert Martin,464,2008;Effective Java,Joshua Bloch,416,2018
+Alex;The Hobbit,Tolkien,310,1937;1984,Orwell,328,1949;Clean Code,Robert Martin,464,2008;Effective Java,Joshua Bloch,416,2018;Dune,Frank Herbert,500,1965
+Max;The Pragmatic Programmer,David Thomas,352,1999;Refactoring,Martin Fowler,448,2018;Java Concurrency in Practice,Brian Goetz,432,2006;Clean Code,Robert Martin,464,2008;Effective Java,Joshua Bloch,416,2018
+Daniel;Head First Java,Kathy Sierra,720,2022;Thinking in Java,Bruce Eckel,1150,2006;Design Patterns,GoF,395,1994;Refactoring,Martin Fowler,448,2018;Clean Code,Robert Martin,464,2008
